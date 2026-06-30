@@ -1,0 +1,16 @@
+{
+  "name": "khak-too-saret",
+  "version": "2.0.0",
+  "description": "خاک تو سرت - Professional VPN/Proxy Management Panel",
+  "author": "امیر علی فرهادی (Amir Ali Farhadi)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute khak-too-saret-db --file=schema.sql",
+    "db:backup": "wrangler d1 export khak-too-saret-db --output=backup.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
